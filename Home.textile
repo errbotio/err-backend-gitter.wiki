@@ -1,0 +1,96 @@
+[[</h1>|----]](/)////To create a new paragraph, prefix your first line of a block of text with p.
+#+BEGIN_QUOTE
+(({(({}))}))//#+BEGIN_QUOTE
+Org-mode supports simple tables (tables with equal number of cells in each row). To create a simple table, just separate the contents of each cell with a | character. For example, * * #+BEGIN_QUOTE
+#+BEGIN_QUOTE
+To create inline spans of code, simply wrap the code in equal signs (=). Orgmode will turn =myFunction= into myFunction.============Simply prefix your header text with the number of * characters to specify heading depth. For example: * Header 1, ** Header 2 and *** Header 3 will be progressively smaller headers.#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+* * * * * ==================** ** ** ** #+BEGIN_QUOTEbq. bq. bq. bq. To force italics or bold, simply double the characters: __mytext__ will appear italic and **mytext** will appear as bold text.<pre><code><pre><code><pre><code><pre><code><pre><code><pre><code><pre><code><pre><code></code>To force italics or bold, simply double the characters: __mytext__ will appear italic and **mytext** will appear as bold text._______To create an acronym, suffix the acronym with the definition in parentheses. For example, JS(JavaScript) will be displayed as JS._______
+**** * * * * * * To display superscript, wrap your text in ^ (carets). To display subscript, wrap your text in ~ (tildes).
+****************
+***
+</pre></code></pre></code></pre></code></pre></code></pre></code></pre></code></pre></code></pre>
+#+BEGIN_QUOTE
+Org-mode supports simple tables (tables with equal number of cells in each row). To create a simple table, just separate the contents of each cell with a | character. For example, To create links to external pages, you need to enclose the URI in double square brackets. (i.e., [[https://github.com/]] will automatically be parsed to https://github.com/)If you want to add text, to be displayed to the user, you write the URI and the text next to each other, both enclosed in square brackets and both of them together enclosed in another pair of square brackets. For example, if you want your link to display the text “GitHub”, you write [[https://github.com][GitHub]].#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+/////======* * * * ======/////
+#+END_QUOTE
+
+#+END_QUOTE
+
+
+|one|two|three|
+|four|five|six|
+
+will appear as a table with two rows and three columns. Additionally, 
+
+|one|two|three|
+|---+---+-----|
+|four|five|six|
+
+will also appear as a table, but the first row will be interpreted as a header row and the <th> tag will be used to render it.
+
+======//////////======
+#+END_QUOTE
+
+#+END_QUOTE
+======
+#+END_QUOTE
+
+#+END_QUOTE
+
+#+END_QUOTE
+
+#+END_QUOTE
+
+#+END_QUOTEwill also appear as a table, but the first row will be interpreted as a header row and the <th> tag will be used to render it.
+#+BEGIN_QUOTE
+1. 1. 1. ======https://github.com/errbotio/err-backend-gitter/wiki/Home/_edit#will appear as a table with two <pre><code><pre><code><pre><code><pre><code><pre><code><pre><code><pre><code><pre><code>To create a blockquote, make sure at least one blank line exists between your text and any surrounding text, and then prefix that block with bq. If you need to extend a blockquote to more than one text block, write bq.. (note the two periods) and prefix your next normal paragraph with p.</code></pre></code></pre></code></pre></code></pre></code></pre></code></pre></code></pre></code></pre>
+#+BEGIN_QUOTE
+=== ***## [+]([&](/))
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+=== **`_to the##*   === **{{{//{{{[[\|*]]}}}//}}}**////****
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+(({(({}))}))//#+BEGIN_QUOTE
+Org-mode supports simple tables (tables with equal number of cells in each row). To create a simple table, just separate the contents of each cell with a | character. For example, * * 
+#+END_QUOTEwill also appear as a table, but the first row will be interpreted as a header row and the <th> tag will be used to render it.
+#+BEGIN_QUOTE
+1. 1. 1. ======https://github.com/errbotio/err-backend-gitter/wiki/Home/_edit#will appear as a table with two rows and three columns. Additionally,
+
+#+END_QUOTE#+BEGIN_QUOTE
+Org-mode
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+END_QUOTE
+********To display an image, simply wrap the image’s URL in ! (exclamation points). If you want to link the image to a URL, you can blend the image and link syntax: place your image URL in the exclamation points and suffix that with a colon and your URL. For example, an image at http://myurl/image.png that should link to http://myurl/ should be written as !http://myurl/image.png!:http://myurl/.********
+#+END_QUOTE
+#+BEGIN_QUOTE
+//*** *** //https://github.com/errbotio/err-backend-gitter/wiki/Home/_edit#//
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+----#+BEGIN_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+[$|**{{{//{{*@]__ **** * * 1. 1. 1. //https://github.com/errbotio/err-backend-gitter/wiki/Home/_edit#//
+To display a link, put the text you want to display in quotes, then a colon (:), then the URL after the colon. For example "GitHub":https://github.com/ will appear as GitHub.
+#+END_QUOTE
+#+BEGIN_QUOTE
+#+END_QUOTE***https://github.com/errbotio/err-backend-gitter/wiki/Home/_edit#***
+(
+create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
+#+END_QUOTE
+&](/))]][Code Blocks are similar to blockquote, except that #+BEGIN_EXAMPLE and #+END_EXAMPLE are used.supports both ordered and unordered lists. T+ or -.
+#+END_QUOTE
+[$|**__
+***?
+**(
+***
+.{bq. bq. bq. bq. })
+***
